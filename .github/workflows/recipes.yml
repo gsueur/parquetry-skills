@@ -1,7 +1,7 @@
 name: recipes
 
 # Every recipe in the skill runs against the live datasets. The data moves
-# under them (OSM nightly, FEMA daily, GMWID weekly), so this catches a
+# under them (OSM nightly, FEMA daily, GMWID monthly), so this catches a
 # change that breaks a query before someone's agent does.
 on:
   # Every branch, not only main: the push gives a PR's head commit the

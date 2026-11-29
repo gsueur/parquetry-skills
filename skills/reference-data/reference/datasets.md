@@ -51,7 +51,7 @@ reads a couple of MB even in the largest country file.
 
 ## GMWID: infrastructure, worldwide
 
-One world file per layer: `gmwid/latest/<layer>.parquet`. Rebuilt weekly.
+One world file per layer: `gmwid/latest/<layer>.parquet`. Rebuilt monthly.
 
 | Group | Layers |
 |---|---|
